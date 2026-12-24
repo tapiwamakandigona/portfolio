@@ -1038,3 +1038,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
   .hero .lede { font-size:17px; line-height:1.4; }
   .page-hero { padding-top:36px; }
 }
+
+.dl-grid .dl-detected { order:-1; }
+#devices { scroll-margin-top:64px; }
