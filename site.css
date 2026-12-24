@@ -1018,3 +1018,23 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
   background: radial-gradient(58% 60% at 50% 46%,
     rgba(24, 23, 21, .92) 0%, rgba(24, 23, 21, .74) 46%, rgba(24, 23, 21, 0) 78%);
 }
+
+/* Keep the name and primary actions visible on narrow screens. */
+@media (max-width: 900px) {
+  .nav { height:auto; min-height:56px; flex-wrap:wrap; justify-content:space-between; gap:0 12px; padding-block:6px; }
+  .nav .brand span { display:inline; }
+  .nav .brand { min-height:36px; gap:2px; }
+  .nav nav { flex-wrap:wrap; gap:0 15px; margin:0; }
+  .nav nav a { display:inline-flex; align-items:center; min-height:40px; }
+  .nav .nav-social { display:none; }
+  html { scroll-padding-top:94px; }
+}
+@media (max-width: 600px) {
+  .nav nav { width:100%; justify-content:space-between; gap:0 6px; }
+  .nav nav a { font-size:13px; padding-inline:0; }
+  .hero { padding-top:clamp(20px,5vh,46px); min-height:0; }
+  .hero .hero-actions { gap:8px; margin-top:18px; }
+  .hero .hero-actions .btn { padding-inline:15px; min-height:44px; }
+  .hero .lede { font-size:17px; line-height:1.4; }
+  .page-hero { padding-top:36px; }
+}

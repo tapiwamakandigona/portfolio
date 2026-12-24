@@ -332,7 +332,7 @@
         ? "Analytics is currently on."
         : preference === "denied"
           ? "Analytics is currently off."
-          : "No analytics loads until you choose.";
+          : "Off until you agree.";
     closeButton.hidden = !known;
     panel.querySelector('[data-consent-choice="granted"]').setAttribute(
       "aria-pressed",
@@ -439,7 +439,7 @@
       "#tapiwa-consent-panel button:focus-visible,#tapiwa-privacy-settings:focus-visible," +
       "#tapiwa-consent-panel summary:focus-visible,#tapiwa-consent-panel a:focus-visible{" +
       "outline:3px solid var(--tc-ink);outline-offset:3px}" +
-      "@media(max-width:390px){#tapiwa-consent-panel{padding:17px}.tapiwa-consent-actions{grid-template-columns:1fr}" +
+      "@media(max-width:640px){#tapiwa-consent-panel{padding:10px 12px;font-size:13px;line-height:1.3}#tapiwa-consent-title{font-size:15px}.tapiwa-consent-copy,.tapiwa-consent-state,.tapiwa-consent-more{margin-top:3px}.tapiwa-consent-actions{margin-top:7px}.tapiwa-consent-choice{padding:5px;min-height:44px}" +
       ".tapiwa-consent-more{font-size:13px;line-height:1.42}.tapiwa-consent-more p{margin-top:7px}.tapiwa-consent-more a{display:inline-block;margin:2px 3px 2px 0}}" +
       "@media(prefers-reduced-motion:reduce){#tapiwa-consent-panel,#tapiwa-privacy-settings{scroll-behavior:auto}}";
     document.head.appendChild(style);
@@ -463,12 +463,12 @@
       '<div class="tapiwa-consent-head">' +
       "<div><h2 id=\"tapiwa-consent-title\">Optional analytics</h2>" +
       '<p class="tapiwa-consent-copy" id="tapiwa-consent-copy">' +
-      "With your permission, Google Analytics helps me see which pages and tools are useful." +
+      "Allow Google Analytics to measure page use?" +
       '</p><p class="tapiwa-consent-state" aria-live="polite"></p></div>' +
       '<button class="tapiwa-consent-close" type="button" aria-label="Close privacy choices">×</button></div>' +
       '<div class="tapiwa-consent-actions">' +
-      '<button class="tapiwa-consent-choice" type="button" data-consent-choice="granted">Allow analytics</button>' +
-      '<button class="tapiwa-consent-choice" type="button" data-consent-choice="denied">Keep analytics off</button>' +
+      '<button class="tapiwa-consent-choice" type="button" data-consent-choice="granted">Allow</button>' +
+      '<button class="tapiwa-consent-choice" type="button" data-consent-choice="denied">Keep off</button>' +
       "</div>" +
       '<details class="tapiwa-consent-more"><summary>What is collected?</summary>' +
       "<p>Collected: page paths, hostnames and fixed actions such as opening a project or using a calculator. " +

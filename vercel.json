@@ -1,7 +1,7 @@
 {
   "cleanUrls": true,
   "trailingSlash": true,
-  "rewrites": [
+  "redirects": [
     {
       "source": "/",
       "has": [
@@ -10,10 +10,9 @@
           "value": "tapride.tapiwa.me"
         }
       ],
-      "destination": "/tapride/"
-    }
-  ],
-  "redirects": [
+      "destination": "https://tapiwa.me/tapride/",
+      "permanent": false
+    },
     {
       "source": "/blog/sending-files-between-phone-and-pc-no-internet",
       "destination": "https://news.tapiwa.me/send-files-without-internet",
