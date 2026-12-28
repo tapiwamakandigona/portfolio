@@ -7,7 +7,7 @@
   <script>(function(){if(location.hostname==="www.tapiwa.me"){location.replace("https://tapiwa.me"+location.pathname+location.search+location.hash);}})();</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Browser FPS — free 3D shooter, no download or install</title>
+  <title>FPS Arena — free 3D shooter, no download or install</title>
   <meta name="description" content="Play a free 3D zombie survival shooter in your browser: no download, no install, no login. 60fps waves, particles and mystery boxes, in TypeScript and WebGL." />
   <meta name="author" content="Tapiwa Makandigona" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -15,7 +15,7 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Tapiwa Makandigona" />
-  <meta property="og:title" content="Browser FPS — free 3D shooter, no download or install" />
+  <meta property="og:title" content="FPS Arena — free 3D shooter, no download or install" />
   <meta property="og:description" content="Play a free 3D zombie survival shooter in your browser: no download, no install, no login. 60fps waves, particles and mystery boxes, in TypeScript and WebGL." />
   <meta property="og:url" content="https://tapiwa.me/fps-game/" />
   <meta property="og:image" content="https://tapiwa.me/og-image.png" />
@@ -31,7 +31,7 @@
   {
     "@context": "https://schema.org",
     "@type": "VideoGame",
-    "name": "Browser FPS",
+    "name": "FPS Arena",
     "url": "https://tapiwa.me/fps-game/",
     "applicationCategory": "Game",
     "gamePlatform": "Web browser",
@@ -76,10 +76,9 @@
 
   <main>
 
-    <section class="page-hero">
-      <div class="stage" aria-hidden="true"><canvas data-field="page" data-arch="4,6,6,3" data-accent="#e8a55a" data-seed="9"></canvas></div>
-      <p class="kicker">3D browser game · Three.js · 2024</p>
-      <h1 class="page-h1">Browser FPS.</h1>
+    <section class="page-hero has-shot">
+      <p class="kicker">3D browser game · Three.js</p>
+      <h1 class="page-h1">FPS Arena.</h1>
       <p class="lede">
         A 3D zombie survival shooter that runs entirely in your browser — no plugins,
         no downloads, no install. Survive escalating waves, grab power-ups from mystery
@@ -87,9 +86,10 @@
       </p>
       <div class="hero-actions">
         <a class="btn btn-coral" href="https://fps.tapiwa.me/" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="fps_arena" data-analytics-destination="demo">Play now</a>
-        <a class="btn btn-ghost" href="https://github.com/tapiwamakandigona/fps-hub" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="fps_arena" data-analytics-destination="source">Source code</a>
+        <a class="btn btn-ghost" href="https://github.com/tapiwamakandigona/fps-game" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="fps_arena" data-analytics-destination="source">Source code</a>
         <a class="btn btn-ghost" href="https://news.tapiwa.me/threejs-fps-hitscan-vs-projectile/">Read the build story</a>
       </div>
+      <img class="hero-shot" src="/assets/home/fps-gameplay.webp" width="1200" height="750" alt="FPS Arena gameplay: zombies closing in across a warehouse, seen over the player's pistol">
     </section>
 
     <section class="section">
@@ -132,7 +132,7 @@
     <section class="section">
       <h2 class="section-label">How it's built</h2>
       <p class="prose-note">
-        Browser FPS is written in <strong>TypeScript</strong> and rendered with
+        FPS Arena is written in <strong>TypeScript</strong> and rendered with
         <strong>Three.js</strong> on top of <strong>WebGL</strong>. The game loop handles
         movement, shooting, enemy AI and wave spawning, while a lightweight particle
         system and pointer-lock controls give it a native, full-screen first-person feel —
