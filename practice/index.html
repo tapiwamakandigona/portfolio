@@ -50,9 +50,21 @@
       position: relative;
       background: #0d1117;
     }
+  
+    .view-switch { display: none; }
+    @media (max-width: 1023px) {
+      .view-switch { display: grid; grid-template-columns: repeat(3, 1fr); background: #161b22; border-bottom: 1px solid #30363d; }
+      .view-switch button { min-height: 46px; font-size: 14px; font-weight: 600; color: #9aa4af; border-bottom: 2px solid transparent; }
+      .view-switch button[aria-pressed="true"] { color: #fff; border-color: #3b82f6; }
+      #sidebar, [data-pane] { display: none !important; }
+      body[data-view="problems"] #sidebar, body[data-view="read"] [data-pane="read"], body[data-view="code"] [data-pane="code"] { display: flex !important; width: 100%; flex: 1 1 auto; }
+      body[data-view="problems"] main { display: none; }
+      [data-pane="code"] > div:first-child { height: auto; flex-wrap: wrap; gap: 6px 10px; padding-block: 6px; }
+      .filter-btn { min-height: 36px; padding-inline: 12px; }
+    }
   </style>
 </head>
-<body class="bg-[#090d13] text-[#e6edf3] min-h-screen flex flex-col antialiased selection:bg-blue-600 selection:text-white">
+<body data-view="read" class="bg-[#090d13] text-[#e6edf3] min-h-screen flex flex-col antialiased selection:bg-blue-600 selection:text-white">
 
   <!-- TOP NAVIGATION HEADER -->
   <header class="h-14 border-b border-[#30363d] bg-[#161b22] px-4 flex items-center justify-between z-10 shrink-0">
@@ -63,7 +75,7 @@
       <div>
         <div class="flex items-center space-x-2">
           <span class="font-bold text-base tracking-tight text-white">AlgoForge</span>
-          <span class="text-xs px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/20 font-medium">Practice Arena</span>
+          <span class="text-xs px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/20 font-medium hidden sm:inline">Practice Arena</span>
         </div>
       </div>
     </div>
@@ -90,7 +102,7 @@
       <!-- Daily Report Button -->
       <button id="openReportBtn" class="flex items-center space-x-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white shadow-md shadow-blue-600/20 transition-all active:scale-95">
         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <span>Daily Report for Mentor</span>
+        <span class="sr-only sm:not-sr-only">Daily Report for Mentor</span><span class="sm:hidden" aria-hidden="true">Report</span>
       </button>
 
       <!-- History Modal Button -->
@@ -100,6 +112,13 @@
       </button>
     </div>
   </header>
+
+  <!-- PHONE AND TABLET VIEW SWITCH -->
+  <nav class="view-switch" aria-label="Practice views">
+    <button type="button" data-view="problems" aria-pressed="false">Problems</button>
+    <button type="button" data-view="read" aria-pressed="true">Description</button>
+    <button type="button" data-view="code" aria-pressed="false">Editor</button>
+  </nav>
 
   <!-- MAIN APP CONTAINER -->
   <div class="flex-1 flex overflow-hidden">
@@ -132,7 +151,7 @@
     <main class="flex-1 flex flex-col lg:flex-row overflow-hidden bg-[#090d13]">
 
       <!-- LEFT COLUMN: PROBLEM DESCRIPTION & HINTS -->
-      <section class="lg:w-5/12 border-b lg:border-b-0 lg:border-r border-[#30363d] flex flex-col overflow-hidden bg-[#0d1117]">
+      <section data-pane="read" class="lg:w-5/12 border-b lg:border-b-0 lg:border-r border-[#30363d] flex flex-col overflow-hidden bg-[#0d1117]">
         <!-- Problem Tabs -->
         <div class="h-10 border-b border-[#30363d] bg-[#161b22] px-4 flex items-center justify-between shrink-0">
           <div class="flex items-center space-x-4 text-xs font-medium">
@@ -196,7 +215,7 @@
       </section>
 
       <!-- RIGHT COLUMN: CODE EDITOR & TEST RUNNER -->
-      <section class="lg:w-7/12 flex flex-col overflow-hidden bg-[#0d1117]">
+      <section data-pane="code" class="lg:w-7/12 flex flex-col overflow-hidden bg-[#0d1117]">
 
         <!-- Editor Toolbar -->
         <div class="h-10 border-b border-[#30363d] bg-[#161b22] px-4 flex items-center justify-between shrink-0">
@@ -338,5 +357,6 @@
 
   <!-- SCRIPT -->
   <script src="app.js"></script>
+  <script src="views.js"></script>
 </body>
 </html>
