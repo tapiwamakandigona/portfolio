@@ -1124,3 +1124,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline-color: va
 .more-work[open] > summary::after { content: "\2212"; }
 .more-work > summary:hover { border-color: var(--ink); }
 .more-work > .work-list { margin-top: 22px; }
+
+/* Brand mark: same glyph and spacing in every header and footer. */
+.brand-mark { width: 20px; height: 20px; flex: none; }
+.nav .brand, .foot-brand { gap: 9px; }
+.nav nav a.active { color: var(--ink); text-decoration: underline; text-decoration-color: var(--coral); text-decoration-thickness: 2px; text-underline-offset: 7px; }

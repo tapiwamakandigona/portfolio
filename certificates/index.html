@@ -27,237 +27,28 @@
   <link rel="stylesheet" href="/site.css" />
 
   <style>
-    body.cert-page {
-      --canvas: #0c0d12;
-      --surface-card: #16171e;
-      --hairline: rgba(255, 255, 255, 0.1);
-      --hairline-soft: rgba(255, 255, 255, 0.08);
-      --ink: #fdfdfd;
-      --body: #c2bfb8;
-      --muted: #8e8b82;
-      --muted-soft: #63615b;
-      background-color: #0c0d12;
-      background-image:
-        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(204, 120, 92, 0.16), transparent 70%),
-        radial-gradient(ellipse 60% 40% at 85% 50%, rgba(93, 184, 166, 0.07), transparent 60%),
-        radial-gradient(ellipse 50% 50% at 15% 80%, rgba(232, 165, 90, 0.05), transparent 60%);
-      background-attachment: fixed;
-      color: #c2bfb8;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .cert-wrap {
-      flex: 1;
-      max-width: 860px;
-      width: 100%;
-      margin: 0 auto;
-      padding: clamp(2rem, 5vw, 3.5rem) clamp(1rem, 4vw, 1.75rem);
-    }
-
-    .breadcrumb-nav {
-      margin-bottom: 2rem;
-    }
-    .breadcrumb-nav a {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      color: var(--muted);
-      font-size: 0.875rem;
-      font-weight: 500;
-      text-decoration: none;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.035);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      transition: all 0.2s ease;
-    }
-    .breadcrumb-nav a:hover {
-      color: #fff;
-      background: rgba(255, 255, 255, 0.08);
-      border-color: rgba(255, 255, 255, 0.15);
-      transform: translateX(-2px);
-    }
-
-    .cert-hero {
-      margin-bottom: 3rem;
-    }
-    .cert-eyebrow {
-      display: inline-block;
-      font-family: var(--mono);
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--coral);
-      margin-bottom: 0.75rem;
-    }
-    .cert-hero h1 {
-      font-family: var(--serif);
-      font-size: clamp(2.2rem, 4.5vw, 3.2rem);
-      font-weight: 400;
-      line-height: 1.1;
-      color: #fdfdfd;
-      margin: 0 0 1rem;
-    }
-    .cert-hero p {
-      color: var(--muted);
-      font-size: clamp(1rem, 2vw, 1.15rem);
-      line-height: 1.6;
-      max-width: 44em;
-    }
-
-    .cert-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 1.75rem;
-    }
-
-    .cert-card {
-      position: relative;
-      background: rgba(255, 255, 255, 0.035);
-      -webkit-backdrop-filter: blur(16px);
-      backdrop-filter: blur(16px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 14px;
-      padding: clamp(1.25rem, 3.5vw, 1.85rem);
-      box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5), inset 0 1px 0 0 rgba(255, 255, 255, 0.05);
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
-    }
-    .cert-card:hover {
-      transform: translateY(-3px);
-      border-color: rgba(204, 120, 92, 0.45);
-      box-shadow: 0 16px 36px -12px rgba(204, 120, 92, 0.15), 0 12px 32px -10px rgba(0, 0, 0, 0.6);
-    }
-
-    .cert-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 0.5rem 1rem;
-      margin-bottom: 0.5rem;
-    }
-    .cert-title {
-      font-family: var(--sans);
-      font-size: 1.25rem;
-      font-weight: 600;
-      color: #fdfdfd;
-      line-height: 1.35;
-      margin: 0;
-    }
-    .cert-date {
-      font-family: var(--mono);
-      font-size: 0.825rem;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-    .cert-issuer {
-      font-size: 0.925rem;
-      color: var(--coral);
-      font-weight: 500;
-      margin-bottom: 0.75rem;
-    }
-    .cert-desc {
-      font-size: 0.95rem;
-      line-height: 1.65;
-      color: #c2bfb8;
-      margin: 0 0 1.25rem;
-    }
-
-    .badge-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 1.25rem;
-    }
-    .cert-badge {
-      font-size: 0.75rem;
-      font-weight: 500;
-      padding: 0.25rem 0.65rem;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      color: #d6d3cd;
-      border: 1px solid rgba(255, 255, 255, 0.09);
-      letter-spacing: 0.02em;
-    }
-    .badge-coral {
-      background: rgba(204, 120, 92, 0.15);
-      color: #e58f75;
-      border-color: rgba(204, 120, 92, 0.35);
-    }
-    .badge-gold {
-      background: rgba(232, 165, 90, 0.15);
-      color: #f3b56a;
-      border-color: rgba(232, 165, 90, 0.35);
-    }
-    .badge-teal {
-      background: rgba(93, 184, 166, 0.15);
-      color: #6ecebe;
-      border-color: rgba(93, 184, 166, 0.35);
-    }
-    .badge-purple {
-      background: rgba(147, 130, 245, 0.15);
-      color: #b4a7fb;
-      border-color: rgba(147, 130, 245, 0.35);
-    }
-    .badge-emerald {
-      background: rgba(52, 211, 153, 0.15);
-      color: #6ee7b7;
-      border-color: rgba(52, 211, 153, 0.35);
-    }
-
-    .cert-footer-row {
-      display: flex;
-      justify-content: flex-start;
-      align-items: center;
-      gap: 1rem;
-      padding-top: 1rem;
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
-    }
-    .cert-verify-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      font-size: 0.85rem;
-      font-weight: 500;
-      color: #fdfdfd;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 8px;
-      padding: 0.45rem 0.9rem;
-      text-decoration: none;
-      transition: all 0.2s ease;
-    }
-    .cert-verify-btn:hover {
-      background: var(--coral);
-      color: #fff;
-      border-color: var(--coral);
-      transform: translateY(-1px);
-    }
-    .cert-verify-btn svg {
-      width: 14px;
-      height: 14px;
-      fill: none;
-      stroke: currentColor;
-      stroke-width: 2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    @media (max-width: 640px) {
-      .cert-header {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .cert-footer-row {
-        flex-direction: column;
-        align-items: stretch;
-      }
-      .cert-verify-btn {
-        justify-content: center;
-      }
-    }
+    /* Same paper and type as the rest of the site; only the list layout is local. */
+    .cert-wrap { flex: 1; width: 100%; max-width: 880px; margin: 0 auto; padding: clamp(36px, 6vw, 72px) var(--pad) var(--section); }
+    .breadcrumb-nav { display: flex; flex-wrap: wrap; gap: 6px 24px; margin-bottom: 30px; }
+    .breadcrumb-nav a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 14px; font-weight: 500; }
+    .breadcrumb-nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .cert-hero { margin-bottom: clamp(32px, 5vw, 52px); }
+    .cert-hero h1 { font-size: clamp(38px, 5.6vw, 60px); line-height: 1.05; letter-spacing: -0.022em; margin-bottom: 18px; }
+    .cert-hero p { font-size: clamp(16.5px, 2vw, 19px); line-height: 1.6; max-width: 36em; }
+    .cert-card { padding: clamp(26px, 4vw, 36px) 0; border-top: 1px solid var(--hairline-strong); }
+    .cert-card:last-child { border-bottom: 1px solid var(--hairline-strong); }
+    .cert-header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 28px; margin-bottom: 6px; }
+    .cert-title { font-family: var(--serif); font-size: clamp(21px, 2.5vw, 26px); font-weight: 500; letter-spacing: -0.012em; line-height: 1.22; }
+    .cert-date { flex: none; font-family: var(--mono); font-size: 13px; color: var(--muted); }
+    .cert-issuer { font-size: 14.5px; font-weight: 500; color: var(--muted); margin-bottom: 14px; }
+    .cert-desc { font-size: 16px; line-height: 1.65; max-width: 44em; margin-bottom: 14px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 12px; }
+    .cert-badge, .cert-badge.badge-coral { padding: 0; background: none; border-radius: 0; letter-spacing: 0; font-size: 13.5px; font-weight: 400; color: var(--muted); }
+    .cert-badge.badge-coral, .badge-gold, .badge-teal, .badge-purple, .badge-emerald { font-weight: 600; color: var(--ink); }
+    .cert-footer-row { display: flex; flex-wrap: wrap; gap: 0 24px; }
+    .cert-verify-btn { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; font-size: 14.5px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
+    .cert-verify-btn svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    @media (max-width: 640px) { .cert-header { flex-direction: column; } }
   </style>
 </head>
 <body class="cert-page">
@@ -274,7 +65,7 @@
   <!-- Global Header Navigation -->
   <header class="nav">
     <a class="brand" href="/" aria-label="Tapiwa Makandigona — home">
-      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true" style="width:20px;height:20px;vertical-align:middle;margin-right:8px;"><path d="M4 7V4h16v3M12 4v16M8 20h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7V4h16v3M12 4v16M8 20h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span>Tapiwa&nbsp;Makandigona</span>
     </a>
     <nav aria-label="Main">
@@ -300,18 +91,17 @@
   </header>
 
   <main class="cert-wrap">
-    <div class="breadcrumb-nav" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem;">
-      <a href="/">&larr; Back to Portfolio</a>
+    <div class="breadcrumb-nav">
+      <a href="/">&larr; Portfolio</a>
       <a href="/resume.pdf" target="_blank" rel="noopener">
         <svg style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        Download Resume (PDF)
+        Résumé (PDF)
       </a>
     </div>
 
     <header class="cert-hero">
-      <span class="cert-eyebrow">Academic Honors &amp; Competitive Awards</span>
       <h1>Certifications &amp; Honors</h1>
-      <p>Verified international Olympiad medals, collegiate cybersecurity credentials, and academic engineering scholarships earned by Tapiwa Makandigona.</p>
+      <p>AI olympiad results, hackathons and the scholarship that brought me to India, with a link to each organiser.</p>
     </header>
 
     <div class="cert-grid">
@@ -334,7 +124,7 @@
         </div>
         <div class="cert-footer-row">
           <a class="cert-verify-btn" href="https://www.africa-oai.org/" target="_blank" rel="noopener">
-            <span>Verify at African AI Olympiad (africa-oai.org)</span>
+            <span>African Olympiad in AI website</span>
             <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
           </a>
         </div>
@@ -359,11 +149,11 @@
         </div>
         <div class="cert-footer-row">
           <a class="cert-verify-btn" href="https://ioai-official.org/" target="_blank" rel="noopener">
-            <span>Verify at IOAI Official</span>
+            <span>IOAI website</span>
             <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
           </a>
           <a class="cert-verify-btn" href="https://ioai2026.kz/" target="_blank" rel="noopener">
-            <span>Host Portal (ioai2026.kz)</span>
+            <span>IOAI 2026 host site</span>
             <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
           </a>
         </div>
@@ -387,7 +177,7 @@
         </div>
         <div class="cert-footer-row">
           <a class="cert-verify-btn" href="https://deeplearningindaba.com/" target="_blank" rel="noopener">
-            <span>Verify at Deep Learning Indaba</span>
+            <span>Deep Learning Indaba website</span>
             <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
           </a>
         </div>
@@ -411,7 +201,7 @@
         </div>
         <div class="cert-footer-row">
           <a class="cert-verify-btn" href="https://sece.ac.in/" target="_blank" rel="noopener">
-            <span>Verify Institution &amp; Affiliation (sece.ac.in)</span>
+            <span>College website</span>
             <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
           </a>
         </div>
@@ -435,7 +225,7 @@
         </div>
         <div class="cert-footer-row">
           <a class="cert-verify-btn" href="https://sece.ac.in/" target="_blank" rel="noopener">
-            <span>Verify at Sri Eshwar College of Engineering</span>
+            <span>College website</span>
             <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
           </a>
         </div>
@@ -459,7 +249,7 @@
         </div>
         <div class="cert-footer-row">
           <a class="cert-verify-btn" href="https://sece.ac.in/" target="_blank" rel="noopener">
-            <span>Verify at Dept. of Cyber Security (sece.ac.in)</span>
+            <span>College website</span>
             <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
           </a>
         </div>
@@ -488,7 +278,7 @@
             <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
           </a>
           <a class="cert-verify-btn" href="/certificates/portfolio-hackathon-2026.png" target="_blank" rel="noopener" style="margin-left: 0.5rem;">
-            <span>View Certificate</span>
+            <span>View certificate</span>
             <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
           </a>
         </div>
@@ -500,7 +290,7 @@
   <!-- Global Footer -->
   <footer class="footer">
     <div class="foot-brand">
-      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true" style="width:20px;height:20px;vertical-align:middle;margin-right:8px;"><path d="M4 7V4h16v3M12 4v16M8 20h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7V4h16v3M12 4v16M8 20h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span>Tapiwa Makandigona</span>
     </div>
     <nav class="foot-links" aria-label="Social">
