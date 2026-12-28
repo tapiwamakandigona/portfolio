@@ -2,7 +2,7 @@
 (function () {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const targets = document.querySelectorAll(
-    ".section, .stats, .dark-band .db-inner > *, .flag-card, .tile, .award-list li"
+    ".page .section, .dl-card"
   );
   targets.forEach((el) => el.classList.add("reveal"));
   const io = new IntersectionObserver(
@@ -113,4 +113,19 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
   }
+})();
+
+/* The homepage says how much it downloaded, which is the point of the site. */
+(function () {
+  var el = document.getElementById("page-weight");
+  if (!el || !window.performance || !performance.getEntriesByType) return;
+  window.addEventListener("load", function () {
+    setTimeout(function () {
+      var n = performance.getEntriesByType("navigation").concat(performance.getEntriesByType("resource"))
+        .reduce(function (t, e) { return t + (e.encodedBodySize || 0); }, 0);
+      if (!n) return;
+      el.textContent = " · This page has loaded " + Math.round(n / 1024) + " KB so far";
+      el.hidden = false;
+    }, 600);
+  });
 })();

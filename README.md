@@ -21,9 +21,9 @@ Vercel builds every pull request as a preview and publishes `main` to tapiwa.me.
 
 | Path | What it is |
 |---|---|
-| `index.html` | Homepage |
+| `index.html`, `home.css` | Homepage and its styles |
 | `site.css`, `site.js` | Styles and behaviour shared by all pages |
-| `net.js` | The WebGL graph behind the hero and project pages |
+| `net.js` | The WebGL graph on some project pages |
 | `analytics.js` | Privacy-aware analytics |
 | `certificates/` | Certifications and honours |
 | `emberdelve/`, `fps-game/`, `lanlink/`, `tapride/`, `todo-app/`, `zimbet/`, `zimpay/`, `zldc/` | Project pages |
