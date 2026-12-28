@@ -16,6 +16,7 @@
   --muted-soft: #8e8b82;
   --hairline: #e6dfd8;
   --hairline-soft: #ebe6df;
+  --hairline-strong: #cfc6ba;
   --canvas: #faf9f5;
   --surface-soft: #f5f0e8;
   --surface-card: #efe9de;
@@ -1041,3 +1042,29 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
 
 .dl-grid .dl-detected { order:-1; }
 #devices { scroll-margin-top:64px; }
+
+/* Awards: title over detail on narrow screens, so neither column is clipped. */
+.award-list li > * { min-width: 0; }
+.award-list span { flex: 0 1 auto; overflow-wrap: anywhere; }
+@media (min-width: 901px) {
+  .award-list h3 { flex: 0 0 56%; }
+  .award-list span { text-align: right; }
+}
+@media (max-width: 900px) {
+  .award-list li { flex-direction: column; align-items: flex-start; gap: 5px; padding: 17px 0; }
+}
+
+/* Tablets: the graph sits under the buttons, never behind the words.
+   Phones: no graph in the hero, the headline and the ask come first. */
+@media (max-width: 1023px) {
+  .hero > .stage {
+    position: relative; order: 2; inset: auto;
+    width: 100%; height: clamp(170px, 26vh, 240px); margin-top: 14px;
+  }
+  .hero::before { content: none; }
+  .hero { min-height: 0; padding-bottom: 28px; }
+}
+@media (max-width: 720px) {
+  .hero > .stage { display: none; }
+  .hero { padding-bottom: 44px; }
+}
