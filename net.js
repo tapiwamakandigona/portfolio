@@ -555,7 +555,7 @@
 
     nodes.forEach(function (c) {
       var kind = c.dataset.field;
-      if (kind === "trio" && mobileView()) { c.remove(); return; }  // one GPU context on phones
+      if (!c.clientWidth) return;   // hidden at this size: no GPU context, no work
       try {
         var f = new Field(c, tune(CONF[kind] || CONF.light, c));
         f.node = c; f.live = true;
@@ -613,6 +613,10 @@
     }
     requestAnimationFrame(frame);
   }
+
+  // a canvas that was hidden at load starts if a rotation or resize reveals it
+  var rz = 0;
+  window.addEventListener("resize", function () { clearTimeout(rz); rz = setTimeout(boot, 250); }, { passive: true });
 
   window.NET_BOOT = boot;  // SPA entry point: call after your canvases are in the DOM
   if (document.readyState === "loading") {
