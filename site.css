@@ -1134,3 +1134,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline-color: va
 .brand-mark { width: 20px; height: 20px; flex: none; }
 .nav .brand, .foot-brand { gap: 9px; }
 .nav nav a.active { color: var(--ink); text-decoration: underline; text-decoration-color: var(--coral); text-decoration-thickness: 2px; text-underline-offset: 7px; }
+
+/* Homepage rhythm */
+.dark-band + .section { padding-top: var(--section); }
+.tile h3::after { content: "\2197"; float: right; font-family: var(--sans); color: var(--muted); transition: color .18s ease; }
+.tile:hover h3::after { color: var(--coral-ink); }
+.more-tools > .tile-grid { margin-top: 18px; }
+@media (min-width: 901px) { .award-list h3 { flex: 0 1 auto; } .award-list span { flex: 0 0 auto; } }
