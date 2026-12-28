@@ -1068,3 +1068,19 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
   .hero > .stage { display: none; }
   .hero { padding-bottom: 44px; }
 }
+
+/* Contact in reach: one email button in every header. */
+.nav-email {
+  display: inline-flex; align-items: center; flex: none;
+  height: 36px; padding: 0 16px; border-radius: 980px;
+  background: var(--ink); color: var(--canvas);
+  font-size: 14px; font-weight: 500;
+  transition: background .18s ease;
+}
+.nav-email:hover { background: #3a3733; }
+.nav .nav-social { margin-left: 0; }
+@media (max-width: 900px) {
+  .nav-email { height: 44px; margin-left: auto; }
+  .nav nav { order: 3; width: 100%; }
+}
+@media (max-width: 1023px) and (min-width: 901px) { .nav { gap: 16px; } .nav nav { gap: 16px; } }
