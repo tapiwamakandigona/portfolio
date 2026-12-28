@@ -1096,3 +1096,31 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
 .footer .motion-toggle:hover { color: var(--on-dark); border-color: var(--on-dark-soft); }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline-color: var(--coral-fill); }
 .footer a:focus-visible, .page-close a:focus-visible, .cta-band a:focus-visible { outline-color: #e39a7e; }
+
+/* Featured cards: product link, code and details side by side. */
+.showcase { padding-bottom: var(--section); }
+.flag-body p.flag-stack { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.flag-links { margin-top: auto; padding-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
+.flag-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 500; color: var(--ink); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--ink) 35%, transparent); text-underline-offset: 4px; }
+.flag-links a:hover { text-decoration-color: currentColor; }
+.flag-links .flag-cta { margin: 0; padding: 0; color: var(--coral-ink); text-decoration-color: currentColor; }
+.tilt .flag-links .flag-cta { display: inline-flex; transform: none; }
+.flag-links .flag-cta::after { content: none; }
+.sheen { pointer-events: none; }
+/* 3D lift only where a pointer can use it: it softens text on touch screens. */
+@media (hover: none) {
+  .flag-card, .tilt figure, .tilt .flag-body, .tilt .flag-cta { transform: none !important; transform-style: flat; will-change: auto; }
+}
+
+/* Folded projects */
+.more-work > summary {
+  list-style: none; cursor: pointer; width: fit-content;
+  display: inline-flex; align-items: center; min-height: 44px; margin-top: 22px; padding: 0 20px;
+  border: 1px solid var(--hairline-strong); border-radius: 980px;
+  font-size: 14px; font-weight: 500; color: var(--ink);
+}
+.more-work > summary::-webkit-details-marker { display: none; }
+.more-work > summary::after { content: "+"; margin-left: 10px; font-size: 17px; line-height: 1; color: var(--coral-ink); }
+.more-work[open] > summary::after { content: "\2212"; }
+.more-work > summary:hover { border-color: var(--ink); }
+.more-work > .work-list { margin-top: 22px; }
