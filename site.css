@@ -1,41 +1,36 @@
-/* ============================================================
-   Tapiwa Makandigona — Anthropic/Claude-inspired system
-   Tokens from the Claude DESIGN.md analysis:
-   cream canvas #faf9f5 · coral #cc785c · ink #141413
-   serif display (Fraunces ≈ Copernicus/Tiempos) + Inter body
-   ============================================================ */
+/* tapiwa.me shared styles: green and yellow, Bricolage Grotesque over Inter. */
 
 /* Fonts are served from this site: no third-party round trips on slow links. */
-@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 400 500; font-display: swap; src: url("/fonts/fraunces.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Bricolage"; font-style: normal; font-weight: 500 800; font-display: swap; src: url("/fonts/bricolage.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("/fonts/inter.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400 500; font-display: swap; src: url("/fonts/jetbrains-mono.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 
 :root {
   --film-poster: url("/media/lattice_poster.webp");
-  --coral: #cc785c;
-  --coral-active: #9a4a30;
-  --coral-fill: #b5583a;   /* buttons: white text at 4.7:1 */
-  --coral-ink: #9a4a30;    /* links and small text on paper: 5.9:1 */
-  --ink: #141413;
-  --body: #3d3d3a;
-  --body-strong: #252523;
-  --muted: #6c6a64;
-  --muted-soft: #8e8b82;
-  --hairline: #e6dfd8;
-  --hairline-soft: #ebe6df;
-  --hairline-strong: #cfc6ba;
-  --canvas: #faf9f5;
-  --surface-soft: #f5f0e8;
-  --surface-card: #efe9de;
-  --cream-strong: #e8e0d2;
-  --dark: #181715;
-  --dark-elev: #252320;
-  --dark-soft: #1f1e1b;
-  --on-dark: #faf9f5;
-  --on-dark-soft: #a09d96;
+  --coral: #1b8a5a;
+  --coral-active: #0a5236;
+  --coral-fill: #0b6b45;   /* buttons: white text at 4.7:1 */
+  --coral-ink: #0b6b45;    /* links and small text on paper: 5.9:1 */
+  --ink: #10201a;
+  --body: #33433b;
+  --body-strong: #1c2c24;
+  --muted: #5a6a61;
+  --muted-soft: #7d8b82;
+  --hairline: #dbe2d6;
+  --hairline-soft: #e4eadf;
+  --hairline-strong: #bfcabb;
+  --canvas: #f5f7f0;
+  --surface-soft: #ebf0e4;
+  --surface-card: #e5ecdd;
+  --cream-strong: #d9e3d0;
+  --dark: #0d3b2a;
+  --dark-elev: #144a36;
+  --dark-soft: #0a2f21;
+  --on-dark: #f5f7f0;
+  --on-dark-soft: #b9cdbf;
   --teal: #5db8a6;
-  --amber: #e8a55a;
-  --serif: "Fraunces", "Tiempos Headline", Garamond, "Times New Roman", serif;
+  --amber: #ffcf3f;
+  --serif: "Bricolage", "Inter", -apple-system, "Segoe UI", sans-serif;
   --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
   --r-md: 8px;
@@ -991,7 +986,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
   display: grid; place-items: center;
   border-radius: 50%;
   border: 1px solid var(--hairline);
-  background: rgba(250, 249, 245, 0.86);
+  background: rgba(245, 247, 240, 0.88);
   backdrop-filter: saturate(180%) blur(12px);
   color: var(--ink);
   font-size: 16px;
@@ -1024,7 +1019,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
   z-index: -1;
   pointer-events: none;
   background: radial-gradient(58% 60% at 50% 46%,
-    rgba(24, 23, 21, .92) 0%, rgba(24, 23, 21, .74) 46%, rgba(24, 23, 21, 0) 78%);
+    rgba(13, 59, 42, .92) 0%, rgba(13, 59, 42, .74) 46%, rgba(13, 59, 42, 0) 78%);
 }
 
 /* Keep the name and primary actions visible on narrow screens. */
@@ -1084,7 +1079,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
   font-size: 14px; font-weight: 500;
   transition: background .18s ease;
 }
-.nav-email:hover { background: #3a3733; }
+.nav-email:hover { background: var(--coral-fill); }
 .nav .nav-social { margin-left: 0; }
 @media (max-width: 900px) {
   .nav-email { height: 44px; margin-left: auto; }
@@ -1096,11 +1091,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
 .work-list p:not(.wl-links) a, .more-oss a, .text-link, .prose-note a, .about-text a, .dl-note a {
   text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
 }
-.foot-fine a, .page-close a:not(.btn) { color: #e39a7e; }
-.footer .motion-toggle { color: var(--on-dark-soft); border-color: #4a463f; }
+.foot-fine a, .page-close a:not(.btn) { color: #ffcf3f; }
+.footer .motion-toggle { color: var(--on-dark-soft); border-color: #3c6b56; }
 .footer .motion-toggle:hover { color: var(--on-dark); border-color: var(--on-dark-soft); }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline-color: var(--coral-fill); }
-.footer a:focus-visible, .page-close a:focus-visible, .cta-band a:focus-visible { outline-color: #e39a7e; }
+.footer a:focus-visible, .page-close a:focus-visible, .cta-band a:focus-visible { outline-color: #ffcf3f; }
 
 /* Featured cards: product link, code and details side by side. */
 .showcase { padding-bottom: var(--section); }
@@ -1161,3 +1156,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline-color: va
   .z-table td:last-child { margin-top: 5px; font-weight: 600; color: var(--ink); }
   .z-table td:last-child::before { content: "Pilot target: "; font-weight: 400; color: var(--muted); }
 }
+
+/* Display type */
+h1, h2, .page-h1, .page .section-label { font-weight: 700; letter-spacing: -0.03em; }
+.flag-body h3, .wl-head h3, .cert-title, .page .promise strong, .stats strong { font-weight: 650; }
+.btn-cream { background: var(--amber); color: var(--ink); }
+.btn-cream:hover { background: #ffdc73; color: var(--ink); }

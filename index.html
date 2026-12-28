@@ -35,11 +35,12 @@
   <meta name="twitter:image" content="https://tapiwa.me/og-image.png" />
   <meta name="twitter:image:alt" content="Tapiwa Makandigona — Full-stack developer from Zimbabwe, now in Coimbatore" />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%23cc785c'/%3E%3Cpath%20d='M9%2011h14v3.4h-5.2V25h-3.6V14.4H9z'%20fill='%23faf9f5'/%3E%3C/svg%3E" />
-  <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%230d3b2a'/%3E%3Cpath%20d='M9%2011h14v3.4h-5.2V25h-3.6V14.4H9z'%20fill='%23ffcf3f'/%3E%3C/svg%3E" />
+  <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/site.css" />
-  <meta name="theme-color" content="#faf9f5" />
+  <link rel="stylesheet" href="/home.css">
+  <meta name="theme-color" content="#0d3b2a" />
   <script src="/analytics.js" defer></script>
 
   <!-- Structured data: Person, Tsoro Studios, WebSite, ProfilePage, project list -->
@@ -226,11 +227,11 @@
 }
   </script>
 </head>
-<body>
+<body class="home">
 
   <svg class="sprite" aria-hidden="true" focusable="false"><defs><symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol><symbol id="i-linkedin" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></symbol><symbol id="i-instagram" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol><symbol id="i-gmail" viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></symbol><symbol id="i-googleplay" viewBox="0 0 24 24"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></symbol></defs></svg>
 
-  <a class="skip-link" href="#work">Skip to content</a>
+  <a class="skip-link" href="#top">Skip to content</a>
 
   <header class="nav">
     <a class="brand" href="#top" aria-label="Tapiwa Makandigona — home">
@@ -261,228 +262,134 @@
 
   <main id="top">
 
-    <!-- HERO -->
-    <section class="hero">
-      <div class="stage" aria-hidden="true">
-        <canvas data-field="light"></canvas>
-      </div>
-      <div class="hero-copy">
-        <p class="kicker">Zimbabwean engineering student in Coimbatore, India</p>
-        <h1>Software that works where bandwidth is scarce.</h1>
-        <p class="lede">I build Flutter apps and websites, and I’m looking for a software engineering internship. So far: three offline Android games on Google Play and VoltZW, a prepaid electricity calculator for Zimbabwe.</p>
-        <div class="hero-actions">
-          <a class="btn btn-coral" href="#work">Projects</a>
-          <a class="btn btn-ghost" href="/resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- STATS -->
-    <section class="stats" aria-label="Highlights">
-      <div><strong>3</strong><span>Android games on Google Play</span></div>
-      <div><strong>Bronze</strong><span>African Olympiad in AI</span></div>
-      <div><strong>Level&nbsp;3</strong><span>International Olympiad in AI · GAITE</span></div>
-      <div><strong>50+</strong><span>public repos on GitHub</span></div>
-    </section>
-
-    <!-- FLAGSHIP -->
-    <section class="section showcase" id="work">
-      <p class="eyebrow">Flagship builds</p>
-      <h2>Three things I'd show first.</h2>
-      <div class="flagship-grid">
-        <article class="flag-card tilt">
-          <span class="slab-edge" aria-hidden="true"></span><span class="sheen" aria-hidden="true"></span>
-          <figure><img src="/assets/home/voltzw.webp" alt="VoltZW calculator turning an amount of money into kWh" width="1200" height="750" loading="lazy" decoding="async"></figure>
-          <div class="flag-body">
-            <h3>VoltZW</h3>
-            <p>Tells Zimbabweans how much prepaid power their money buys, across every stepped tariff.</p>
-            <p class="flag-stack">Next.js · TypeScript · Appwrite</p>
-            <div class="flag-links"><a class="flag-cta" href="https://zesa.tapiwa.me/" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="voltzw" data-analytics-destination="demo" aria-label="VoltZW: use it live">Use it live</a><a href="https://github.com/tapiwamakandigona/voltzw" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="voltzw" data-analytics-destination="source" aria-label="VoltZW: code">Code</a></div>
+    <section class="h-hero">
+      <div class="h-hero-in">
+        <div class="h-copy">
+          <h1>I build apps that keep working when the internet doesn’t.</h1>
+          <p class="h-lede">I’m Tapiwa, an engineering student from Zimbabwe, now in Coimbatore, India. I design, build and ship Flutter apps, games and websites on my own. I’m looking for a software engineering internship.</p>
+          <div class="h-actions">
+            <a class="btn btn-yellow" href="mailto:tapiwamakandigona.2026eee@sece.ac.in?subject=Software%20engineering%20internship" data-analytics-event="portfolio_contact_click" data-analytics-method="email">Email me about an internship</a>
+            <a class="btn btn-line" href="/resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
           </div>
-        </article>
-        <article class="flag-card tilt">
-          <span class="slab-edge" aria-hidden="true"></span><span class="sheen" aria-hidden="true"></span>
-          <figure><img src="/assets/home/fps-gameplay.webp" alt="FPS Arena gameplay: zombies closing in across a warehouse, seen over the player's pistol" width="1200" height="750" loading="lazy" decoding="async"></figure>
-          <div class="flag-body">
-            <h3>FPS Arena</h3>
-            <p>A zombie shooter that runs in a browser tab, with nothing to install.</p>
-            <p class="flag-stack">TypeScript · Three.js · WebGL</p>
-            <div class="flag-links"><a class="flag-cta" href="https://fps.tapiwa.me/" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="fps_arena" data-analytics-destination="demo" aria-label="FPS Arena: play it">Play it</a><a href="https://github.com/tapiwamakandigona/fps-game" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="fps_arena" data-analytics-destination="source" aria-label="FPS Arena: code">Code</a><a href="/fps-game/" data-analytics-event="portfolio_project_click" data-analytics-project="fps_arena" data-analytics-destination="details" aria-label="FPS Arena: details">Details</a></div>
-          </div>
-        </article>
-        <article class="flag-card tilt">
-          <span class="slab-edge" aria-hidden="true"></span><span class="sheen" aria-hidden="true"></span>
-          <figure><img src="/assets/home/emberdelve.webp" alt="Emberdelve title art with three dice" width="1200" height="750" loading="lazy" decoding="async"></figure>
-          <div class="flag-body">
-            <h3>Emberdelve</h3>
-            <p>A dice roguelite that plays offline. Free on Google Play, with no ads.</p>
-            <p class="flag-stack">Flutter · Dart</p>
-            <div class="flag-links"><a class="flag-cta" href="https://play.google.com/store/apps/details?id=com.tsorostudios.emberdelve" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="emberdelve" data-analytics-destination="play_store" aria-label="Emberdelve: google play">Google Play</a><a href="https://github.com/tapiwamakandigona/emberdelve" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="emberdelve" data-analytics-destination="source" aria-label="Emberdelve: code">Code</a><a href="/emberdelve/" data-analytics-event="portfolio_project_click" data-analytics-project="emberdelve" data-analytics-destination="details" aria-label="Emberdelve: details">Details</a></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-
-
-    <!-- SELECTED WORK -->
-    <section class="section">
-      <p class="eyebrow">More work</p>
-      <h2>Built, shipped, maintained.</h2>
-      <ol class="work-list">
-        <li>
-          <div class="wl-head"><h3>LedgerFarm</h3><span class="wl-year">2026</span></div>
-          <p>Multi-entity double-entry bookkeeping for people who run several LLCs. One login, consolidated reports, flat pricing.</p>
-          <p class="wl-tags">React · Convex · SaaS</p>
-          <p class="wl-links"><a href="https://ledgerfarm.tapiwa.me/" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="ledgerfarm" data-analytics-destination="demo">Live</a><a href="https://ledgerfarm.tapiwa.me/demo">Sample books</a></p>
-        </li>
-        <li>
-          <div class="wl-head"><h3>LanLink</h3><span class="wl-year">2026</span></div>
-          <p>Phone-to-laptop file transfer over Wi-Fi. No internet, no accounts, no limits.</p>
-          <p class="wl-tags">Flutter · Local-first</p>
-          <p class="wl-links"><a href="https://tapiwa.me/lanlink/" data-analytics-event="portfolio_project_click" data-analytics-project="lanlink" data-analytics-destination="details">Project page</a><a href="https://tapiwa.me/lanlink/downloads/" data-analytics-event="portfolio_project_click" data-analytics-project="lanlink" data-analytics-destination="download">Download</a><a href="https://github.com/tapiwamakandigona/lanlink" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="lanlink" data-analytics-destination="source">Code</a></p>
-        </li>
-        <li>
-          <div class="wl-head"><h3>S26U Kernel &amp; Platform Suite</h3><span class="wl-year">2026</span></div>
-          <p>A GKI kernel built on free runners, all 8 panel modes unlocked, a 47&nbsp;KB system equalizer.</p>
-          <p class="wl-tags">Android · GKI kernel · Kotlin</p>
-          <p class="wl-links"><a href="https://github.com/tapiwamakandigona/s26u-kernel" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="s26u_kernel" data-analytics-destination="source">Kernel CI</a><a href="https://github.com/tapiwamakandigona/podeq" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="podeq" data-analytics-destination="source">PodEQ</a><a href="https://github.com/tapiwamakandigona/s26u-flow-display" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="s26u_flow_display" data-analytics-destination="source">Display modes</a></p>
-        </li>
-        <li>
-          <div class="wl-head"><h3>TapRide</h3><span class="wl-year">2026</span></div>
-          <p>Ride-hailing with live GPS and in-app chat — on OpenStreetMap, no Google key.</p>
-          <p class="wl-tags">React · Appwrite · Leaflet</p>
-          <p class="wl-links"><a href="https://tapiwa.me/tapride/" data-analytics-event="portfolio_project_click" data-analytics-project="tapride" data-analytics-destination="details">Project page</a><a href="https://github.com/tapiwamakandigona/tapride" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="tapride" data-analytics-destination="source">Code</a></p>
-        </li>
-      </ol>
-      <details class="more-work">
-        <summary>Show 3 more projects</summary>
-        <ol class="work-list">
-        <li>
-          <div class="wl-head"><h3>ZimPay</h3><span class="wl-year">2025</span></div>
-          <p>Real-time digital banking simulation with secure authentication and instant transfers.</p>
-          <p class="wl-tags">React · TypeScript · Supabase · Tailwind</p>
-          <p class="wl-links"><a href="https://zimpay.tapiwa.me/" target="_blank" rel="noopener">Live app</a><a href="https://tapiwa.me/zimpay/">About</a><a href="https://github.com/tapiwamakandigona/zimpay" target="_blank" rel="noopener">Code</a></p>
-        </li>
-        <li>
-          <div class="wl-head"><h3>ChemLab ZW</h3><span class="wl-year">2026</span></div>
-          <p>A Cambridge A-Level chemistry lab for students who have no lab.</p>
-          <p class="wl-tags">React · Vite · EdTech</p>
-          <p class="wl-links"><a href="https://github.com/tapiwamakandigona/chem-lab" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="chem_lab" data-analytics-destination="source">Code</a></p>
-        </li>
-        <li>
-          <div class="wl-head"><h3>Zimbabwe Language Data Commons</h3><span class="wl-year">2026</span></div>
-          <p>A team proposal for consent-based Shona and Ndebele language data.</p>
-          <p class="wl-tags">African NLP · Data governance</p>
-          <p class="wl-links"><a href="https://tapiwa.me/zldc/" data-analytics-event="portfolio_project_click" data-analytics-project="zldc" data-analytics-destination="details">Project page</a></p>
-        </li>
-        </ol>
-      </details>
-      <a class="text-link" href="https://github.com/tapiwamakandigona?tab=repositories" target="_blank" rel="noopener">All repos on GitHub</a>
-    </section>
-
-    <!-- DARK BAND -->
-    <section class="dark-band">
-      <div class="stage stage-dark" aria-hidden="true">
-        <video class="band-film" autoplay muted loop playsinline preload="none"
-               poster="/media/lattice_poster.webp" disablepictureinpicture>
-          <source src="/media/lattice.mp4" type="video/mp4">
-        </video>
-        <canvas data-field="dark"></canvas>
-      </div>
-      <div class="db-inner">
-        <div class="db-copy">
-          <p class="eyebrow eyebrow-dark">Under the hood</p>
-          <h2>Down to the kernel when it has to be.</h2>
-          <p>Friendly products on top. Kernel builds, 47&nbsp;KB binaries and locked 60fps underneath.</p>
         </div>
-        <div class="terminal">
-          <div class="cw-bar cw-bar-dark"><i></i><i></i><i></i><span>kernel-ci</span></div>
-          <pre><code><span class="tp">$</span> ./build.sh --target s26u android15-6.6
-<span class="tg">✓</span> toolchain  clang-r522817
-<span class="tg">✓</span> defconfig  s26u_gki_defconfig
-<span class="tg">✓</span> Image.gz   14.2 MB  (free runner, 38 min)
-<span class="tp">$</span> adb reboot bootloader &amp;&amp; \
-  fastboot boot Image.gz
-<span class="tg">✓</span> booted     6.6.30-android15 #1 SMP</code></pre>
+        <div class="h-phones">
+          <img class="phone p1" src="/assets/home/voltzw-phone.webp" width="560" height="1112" alt="VoltZW working out how many kWh 500 ZiG buys" fetchpriority="high">
+          <img class="phone p2" src="/assets/home/emberdelve-phone.webp" width="560" height="995" alt="A turn of combat in Emberdelve">
+          <img class="phone p3" src="/lanlink/shots/home-live.webp" width="640" height="1385" alt="LanLink sending a video to a nearby laptop">
         </div>
       </div>
     </section>
 
-    <!-- OPEN SOURCE -->
-    <section class="section" id="open-source">
-      <span id="oss" class="anchor-alias" aria-hidden="true"></span>
-      <p class="eyebrow">Open source</p>
-      <h2>Small tools, kept sharp.</h2>
-      <div class="tile-grid">
-        <a class="tile" href="https://github.com/tapiwamakandigona/env-guard" target="_blank" rel="noopener">
-          <h3>env-guard</h3><p>Never deploy with missing config.</p>
-        </a>
-        <a class="tile" href="https://github.com/tapiwamakandigona/ts-color-utils" target="_blank" rel="noopener">
-          <h3>ts-color-utils</h3><p>Typed colour maths, zero deps.</p>
-        </a>
-        <a class="tile" href="https://github.com/tapiwamakandigona/react-ui-kit" target="_blank" rel="noopener">
-          <h3>react-ui-kit</h3><p>React components, zero deps.</p>
-        </a>
-        <a class="tile" href="https://github.com/tapiwamakandigona/express-api-starter" target="_blank" rel="noopener">
-          <h3>express-api-starter</h3><p>REST API, ready to ship.</p>
-        </a>
-      </div>
-      <details class="more-work more-tools">
-        <summary>Show 4 more tools</summary>
-        <div class="tile-grid">
-        <a class="tile" href="https://github.com/tapiwamakandigona/json-lint-cli" target="_blank" rel="noopener">
-          <h3>json-lint-cli</h3><p>Lint and format JSON, fast.</p>
-        </a>
-        <a class="tile" href="https://github.com/tapiwamakandigona/pwgen-cli" target="_blank" rel="noopener">
-          <h3>pwgen-cli</h3><p>Secure passwords from the shell.</p>
-        </a>
-        <a class="tile" href="https://github.com/tapiwamakandigona/http-ping-cli" target="_blank" rel="noopener">
-          <h3>http-ping-cli</h3><p>Endpoint health from the shell.</p>
-        </a>
-        <a class="tile" href="https://github.com/tapiwamakandigona/md-preview-server" target="_blank" rel="noopener">
-          <h3>md-preview-server</h3><p>Live Markdown preview.</p>
-        </a>
-        </div>
-      </details>
-      <p class="more-oss">Also
-      <a href="https://tapiwa.me/zimbet/" data-analytics-event="portfolio_project_click" data-analytics-project="zimbet" data-analytics-destination="details">ZimBet</a>,
-      <a href="https://tapiwa.me/zimpay/" data-analytics-event="portfolio_project_click" data-analytics-project="zimpay" data-analytics-destination="details">ZimPay</a>,
-      <a href="https://tapiwa.me/todo-app/" data-analytics-event="portfolio_project_click" data-analytics-project="tapdo" data-analytics-destination="details">TapDo</a>,
-      <a href="https://github.com/tapiwamakandigona/quickbucks" target="_blank" rel="noopener">QuickBucks</a>, and
-      <a href="https://github.com/tapiwamakandigona/FontaineOS" target="_blank" rel="noopener">FontaineOS</a> — a bare-metal x86 kernel in C++.</p>
+    <section class="h-proof" aria-label="Highlights">
+      <div><strong>3 games</strong><span>live on Google Play</span></div>
+      <div><strong>200+ releases</strong><span>of Emberdelve, signed and built in CI</span></div>
+      <div><strong>Bronze</strong><span>African Olympiad in AI, 2026</span></div>
+      <div><strong>Level 3 award</strong><span>GAITE, International Olympiad in AI, 2026</span></div>
     </section>
 
-    <!-- RECOGNITION & CERTIFICATIONS -->
-    <section class="section" id="recognition">
-      <p class="eyebrow">Certifications &amp; Honors</p>
-      <h2>Measured against the world.</h2>
-      <ul class="award-list">
-        <li><h3>Level Three Award, International Olympiad in AI</h3><span>GAITE contest · Astana 2026 · Team Zimbabwe</span></li>
-        <li><h3>Bronze medal, African Olympiad in AI</h3><span>Individual · Team placed 4th</span></li>
-        <li><h3>Zimbabwe Presidential Scholarship</h3><span>B.E. Electrical &amp; Electronics Engineering, India</span></li>
+    <section class="h-work" id="work">
+      <h2 class="h-title">Three projects, start to finish</h2>
+      <article class="case case-volt">
+        <div class="case-copy">
+          <p class="case-name">VoltZW</p>
+          <h3>How much electricity will my money buy?</h3>
+          <dl>
+            <div><dt>The problem</dt><dd>Prepaid power in Zimbabwe is sold in price bands that climb as you buy more each month. It is hard to know what a payment will get you.</dd></div>
+            <div><dt>What I built</dt><dd>A free calculator that works both ways, money to units and units to money, across all six bands, the 6% levy and the 400 kWh monthly quota.</dd></div>
+            <div><dt>Where it stands</dt><dd>Live, with no login. Built with Next.js and TypeScript as a static site, so there is no app server to wait for.</dd></div>
+          </dl>
+          <p class="case-links"><a href="https://zesa.tapiwa.me/" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="voltzw" data-analytics-destination="demo">Try the calculator</a><a href="https://github.com/tapiwamakandigona/voltzw" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="voltzw" data-analytics-destination="source">Code</a></p>
+        </div>
+        <div class="case-media"><img class="phone " src="/assets/home/voltzw-phone.webp" width="560" height="1112" alt="VoltZW calculator showing 158.8 kWh for 500 ZiG" loading="lazy" decoding="async"></div>
+      </article>
+      <article class="case case-lan">
+        <div class="case-copy">
+          <p class="case-name">LanLink</p>
+          <h3>Move a file between phone and laptop, with no data.</h3>
+          <dl>
+            <div><dt>The problem</dt><dd>Getting a video from a phone to a laptop often means uploading it first. That is slow, and where data is expensive it costs money.</dd></div>
+            <div><dt>What I built</dt><dd>An app that finds nearby devices and sends files straight over Wi-Fi. Transfers are encrypted, and each device is checked by its certificate.</dd></div>
+            <div><dt>Where it stands</dt><dd>Builds for Android, iOS, Windows, macOS and Linux from one Flutter codebase, with more than 20 public releases.</dd></div>
+          </dl>
+          <p class="case-links"><a href="/lanlink/" data-analytics-event="portfolio_project_click" data-analytics-project="lanlink" data-analytics-destination="details">See how it works</a><a href="/lanlink/downloads/" data-analytics-event="portfolio_project_click" data-analytics-project="lanlink" data-analytics-destination="download">Download</a><a href="https://github.com/tapiwamakandigona/lanlink" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="lanlink" data-analytics-destination="source">Code</a></p>
+        </div>
+        <div class="case-media"><img class="phone " src="/lanlink/shots/home-live.webp" width="640" height="1385" alt="LanLink home screen with a transfer in progress" loading="lazy" decoding="async"><img class="phone second" src="/lanlink/shots/receive-qr.webp" width="640" height="1385" alt="LanLink receive screen with a one-time QR code" loading="lazy" decoding="async"></div>
+      </article>
+      <article class="case case-ember">
+        <div class="case-copy">
+          <p class="case-name">Emberdelve</p>
+          <h3>A dice game where losing is always your own call.</h3>
+          <dl>
+            <div><dt>The problem</dt><dd>I wanted a dice game with nothing hidden, where a loss comes down to your choices and not a secret modifier.</dd></div>
+            <div><dt>What I built</dt><dd>A turn-based roguelite that shows the enemy’s next move before you commit. Runs are seeded, so the same choices always play out the same way.</dd></div>
+            <div><dt>Where it stands</dt><dd>Free on Google Play with 100+ downloads. It plays offline, has no ads, and was made with Flutter.</dd></div>
+          </dl>
+          <p class="case-links"><a href="https://play.google.com/store/apps/details?id=com.tsorostudios.emberdelve" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="emberdelve" data-analytics-destination="play_store">Get it on Google Play</a><a href="/emberdelve/" data-analytics-event="portfolio_project_click" data-analytics-project="emberdelve" data-analytics-destination="details">Details</a><a href="https://github.com/tapiwamakandigona/emberdelve" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="emberdelve" data-analytics-destination="source">Code</a></p>
+        </div>
+        <div class="case-media"><img class="phone " src="/assets/home/emberdelve-phone.webp" width="560" height="995" alt="Emberdelve combat: five dice, with the enemy’s next move shown" loading="lazy" decoding="async"></div>
+      </article>
+    </section>
+
+    <section class="h-wrap h-more">
+      <h2 class="h-title">More I’ve shipped</h2>
+      <div class="h-duo">
+        <article><a href="https://fps.tapiwa.me/" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="fps_arena" data-analytics-destination="demo"><img src="/assets/home/fps-gameplay.webp" width="1200" height="750" alt="FPS Arena gameplay in a warehouse, with zombies approaching" loading="lazy" decoding="async"><h3>FPS Arena</h3></a><p>A 3D zombie shooter that runs in a browser tab. TypeScript and Three.js.</p></article>
+        <article><a href="https://ledgerfarm.tapiwa.me/demo" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="ledgerfarm" data-analytics-destination="demo"><img src="/assets/home/ledgerfarm.webp" width="1000" height="625" alt="LedgerFarm demo: income and expenses across three companies" loading="lazy" decoding="async"><h3>LedgerFarm</h3></a><p>Double-entry bookkeeping for people who run several companies, with sample books to explore.</p></article>
+      </div>
+      <ul class="h-list">
+        <li><h3>Fliptide and Pyregrove</h3><p>A one-tap gravity runner and a pixel action-platformer, both on Google Play.</p><p><a href="https://play.google.com/store/apps/details?id=com.tsorostudios.fliptide" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="tsoro_studios" data-analytics-destination="play_store">Fliptide</a><a href="https://play.google.com/store/apps/details?id=com.tsorostudios.pyregrove" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="tsoro_studios" data-analytics-destination="play_store">Pyregrove</a></p></li>
+        <li><h3>Android kernel for the itel S26 Ultra</h3><p>A custom kernel compiled on free CI runners, plus a 47&nbsp;KB system equaliser.</p><p><a href="https://github.com/tapiwamakandigona/s26u-kernel" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="s26u_kernel" data-analytics-destination="source">Kernel CI</a><a href="https://github.com/tapiwamakandigona/podeq" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="podeq" data-analytics-destination="source">PodEQ</a></p></li>
+        <li><h3>TapRide</h3><p>Ride-hailing with live GPS and in-app chat, built on OpenStreetMap.</p><p><a href="/tapride/" data-analytics-event="portfolio_project_click" data-analytics-project="tapride" data-analytics-destination="details">Details</a><a href="https://github.com/tapiwamakandigona/tapride" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="tapride" data-analytics-destination="source">Code</a></p></li>
+        <li><h3>ZimPay</h3><p>A banking simulation with instant transfers and row-level security.</p><p><a href="https://zimpay.tapiwa.me/" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="zimpay" data-analytics-destination="demo">Live</a><a href="https://github.com/tapiwamakandigona/zimpay" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="zimpay" data-analytics-destination="source">Code</a></p></li>
+        <li><h3>ChemLab ZW</h3><p>A virtual A-Level chemistry lab for students who don’t have a real one.</p><p><a href="https://github.com/tapiwamakandigona/chem-lab" target="_blank" rel="noopener" data-analytics-event="portfolio_project_click" data-analytics-project="chem_lab" data-analytics-destination="source">Code</a></p></li>
+        <li><h3>Zimbabwe Language Data Commons</h3><p>A team proposal for consent-based Shona and Ndebele language data.</p><p><a href="/zldc/" data-analytics-event="portfolio_project_click" data-analytics-project="zldc" data-analytics-destination="details">Proposal</a></p></li>
       </ul>
-      <a class="text-link" href="/certificates/">See all certifications and honours</a>
     </section>
 
-    <!-- ABOUT -->
-    <section class="section about" id="about">
-      <p class="eyebrow">About</p>
-      <h2>Curiosity first, then products.</h2>
-      <div class="about-cols">
-        <p>Self-taught, from Kwekwe. Started with small scripts, ended up building kernels, corpora and games. Now studying Electrical and Electronics Engineering at Sri Eshwar College of Engineering, Coimbatore.</p>
-        <p>TypeScript and React on top, Appwrite or Supabase behind, Kotlin and Flutter on Android, WebGL when it needs to move. Built in the open.</p>
+    <section class="h-bring">
+      <div class="h-wrap">
+        <h2 class="h-title">What I’d bring to your team</h2>
+        <div class="h-skills">
+          <div><h3>Mobile</h3><p>Flutter and Dart from first screen to store listing. I run releases, signing and updates myself.</p></div>
+          <div><h3>Web</h3><p>TypeScript, React and Next.js, with Appwrite, Supabase or Convex behind them.</p></div>
+          <div><h3>Machine learning</h3><p>PyTorch, trained through three rounds of Zimbabwe’s national AI olympiad and two international contests.</p></div>
+          <div><h3>Finishing things</h3><p>Automated tests, CI builds and release notes on solo projects. You can read the code and use the result.</p></div>
+        </div>
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="cta-band" id="contact">
-      <h2>Open to software engineering internships.</h2>
-      <p>Coimbatore, India · UTC+5:30</p>
-      <div class="cta-actions">
-        <a class="btn btn-cream" href="mailto:tapiwamakandigona.2026eee@sece.ac.in?subject=Software%20engineering%20internship" data-analytics-event="portfolio_contact_click" data-analytics-method="email">Email Tapiwa</a>
-        <a class="btn btn-outline-cream" href="https://www.linkedin.com/in/tapiwa-makandigona/" target="_blank" rel="me noopener" data-analytics-event="portfolio_contact_click" data-analytics-method="linkedin">
-          <svg class="btn-ico" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+    <section class="h-wrap h-honours" id="recognition">
+      <h2 class="h-title">Honours</h2>
+      <ul class="h-list">
+        <li><h3>Bronze medal, African Olympiad in AI</h3><p>Individual medal at the first edition, Tunisia 2026. The team placed 4th.</p><p><a href="https://www.africa-oai.org/successful-completion-of-the-first-african-olympiad-in-ai-aoai-tunisia-2026-results-2/" target="_blank" rel="noopener">Official results</a></p></li>
+        <li><h3>Level 3 award, International Olympiad in AI</h3><p>GAITE contest, Astana 2026, on the first team Zimbabwe sent.</p><p><a href="/certificates/">Details</a></p></li>
+        <li><h3>Zimbabwe Presidential Scholarship</h3><p>For a B.E. in Electrical and Electronics Engineering in India, 2026 to 2030.</p><p><a href="/certificates/">All certificates</a></p></li>
+      </ul>
+    </section>
+
+    <section class="h-wrap h-about" id="about">
+      <h2 class="h-title">From Kwekwe to Coimbatore</h2>
+      <div>
+        <p>I taught myself to code in Kwekwe, Zimbabwe, working through power cuts and learning the app stores the hard way. That is why I care about apps that are light, work offline and don’t waste anyone’s data.</p>
+        <p>I now study Electrical and Electronics Engineering at Sri Eshwar College of Engineering, and publish my games as Tsoro Studios. I write about what I build at <a href="https://news.tapiwa.me/">news.tapiwa.me</a>.</p>
+      </div>
+    </section>
+
+    <section class="h-wrap h-oss" id="open-source">
+      <span id="oss" class="anchor-alias" aria-hidden="true"></span>
+      <h2 class="h-title">Open source</h2>
+      <p>Small tools you can read in one sitting: <a href="https://github.com/tapiwamakandigona/env-guard" target="_blank" rel="noopener">env-guard</a>, <a href="https://github.com/tapiwamakandigona/ts-color-utils" target="_blank" rel="noopener">ts-color-utils</a>, <a href="https://github.com/tapiwamakandigona/react-ui-kit" target="_blank" rel="noopener">react-ui-kit</a>, <a href="https://github.com/tapiwamakandigona/express-api-starter" target="_blank" rel="noopener">express-api-starter</a>, <a href="https://github.com/tapiwamakandigona/json-lint-cli" target="_blank" rel="noopener">json-lint-cli</a>, <a href="https://github.com/tapiwamakandigona/pwgen-cli" target="_blank" rel="noopener">pwgen-cli</a>, <a href="https://github.com/tapiwamakandigona/http-ping-cli" target="_blank" rel="noopener">http-ping-cli</a>, <a href="https://github.com/tapiwamakandigona/md-preview-server" target="_blank" rel="noopener">md-preview-server</a>. There are 50+ public repos on <a href="https://github.com/tapiwamakandigona?tab=repositories" target="_blank" rel="noopener">my GitHub</a>.</p>
+    </section>
+
+    <section class="h-contact" id="contact">
+      <div class="h-wrap">
+        <h2>Hiring an intern who ships?</h2>
+        <p>Tell me what your team is working on. I’m in Coimbatore, India (UTC+5:30).</p>
+        <div class="h-actions">
+          <a class="btn btn-yellow" href="mailto:tapiwamakandigona.2026eee@sece.ac.in?subject=Software%20engineering%20internship" data-analytics-event="portfolio_contact_click" data-analytics-method="email">Email me</a>
+          <a class="btn btn-line" href="https://www.linkedin.com/in/tapiwa-makandigona/" target="_blank" rel="me noopener" data-analytics-event="portfolio_contact_click" data-analytics-method="linkedin">LinkedIn</a>
+        </div>
+        <p class="h-mail">tapiwamakandigona.2026eee@sece.ac.in</p>
       </div>
     </section>
 
@@ -505,12 +412,10 @@
       <a href="mailto:silentics.org@gmail.com" data-analytics-event="portfolio_contact_click" data-analytics-method="email">
         <svg aria-hidden="true"><use href="#i-gmail"/></svg>Email</a>
     </nav>
-    <p class="foot-fine">© <span id="yr">2026</span> Tapiwa Makandigona · From Zimbabwe 🇿🇼 · now in Coimbatore, India · <a href="/certificates/">Certifications</a> · <a href="/privacy/">Privacy</a>
-      <button class="motion-toggle" type="button" data-motion-toggle hidden>Motion</button>
+    <p class="foot-fine">© <span id="yr">2026</span> Tapiwa Makandigona · From Zimbabwe 🇿🇼 · now in Coimbatore, India · <a href="/certificates/">Certifications</a> · <a href="/privacy/">Privacy</a><span id="page-weight" hidden></span>
     </p>
   </footer>
 
-  <script src="/net.js" defer></script>
   <script src="/site.js" defer></script>
 </body>
 </html>
