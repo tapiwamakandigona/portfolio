@@ -8,7 +8,9 @@
 :root {
   --film-poster: url("/media/lattice_poster.webp");
   --coral: #cc785c;
-  --coral-active: #a9583e;
+  --coral-active: #9a4a30;
+  --coral-fill: #b5583a;   /* buttons: white text at 4.7:1 */
+  --coral-ink: #9a4a30;    /* links and small text on paper: 5.9:1 */
   --ink: #141413;
   --body: #3d3d3a;
   --body-strong: #252523;
@@ -57,7 +59,7 @@ h1, h2, h3 { color: var(--ink); text-wrap: balance; }
 h1, h2 { font-family: var(--serif); font-weight: 400; }
 p { text-wrap: pretty; }
 img { max-width: 100%; display: block; }
-a { color: var(--coral); text-decoration: none; }
+a { color: var(--coral-ink); text-decoration: none; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; border-radius: 2px; }
 
 /* legacy inbound anchors (/#oss) keep working without showing up in layout */
@@ -79,11 +81,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
   border-radius: 980px;
   transition: background .18s ease, border-color .18s ease, transform .18s ease;
 }
-.btn-coral { background: var(--coral); color: #fff; }
+.btn-coral { background: var(--coral-fill); color: #fff; }
 .btn-coral:hover { background: var(--coral-active); }
 .btn-ghost { background: var(--canvas); color: var(--ink); border: 1px solid var(--hairline); }
 .btn-ghost:hover { border-color: var(--muted-soft); }
-.btn-cream { background: var(--coral); color: #fff; }
+.btn-cream { background: var(--coral-fill); color: #fff; }
 .btn-cream:hover { background: var(--coral-active); }
 .btn-outline-cream { color: #fff; border: 1px solid rgba(255,255,255,.55); }
 .btn-outline-cream:hover { border-color: #fff; }
@@ -201,7 +203,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
 }
 .eyebrow {
   font-size: 15px; font-weight: 500;
-  color: var(--coral);
+  color: var(--coral-ink);
   margin-bottom: 12px;
 }
 .eyebrow-dark { color: var(--amber); }
@@ -231,7 +233,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
 .flag-body { padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
 .flag-body h3 { font-family: var(--serif); font-weight: 500; font-size: 22px; letter-spacing: -0.01em; }
 .flag-body p { font-size: 14.5px; color: var(--body); }
-.flag-cta { margin-top: auto; padding-top: 10px; font-size: 14px; font-weight: 500; color: var(--coral); }
+.flag-cta { margin-top: auto; padding-top: 10px; font-size: 14px; font-weight: 500; color: var(--coral-ink); }
 .flag-cta::after { content: " \203A"; opacity: 0; transition: opacity .18s ease; }
 .flag-card:hover .flag-cta::after { opacity: 1; }
 .flag-card:hover .flag-cta { color: var(--coral-active); }
@@ -242,7 +244,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
 .work-list li:last-child { border-bottom: 1px solid var(--hairline); }
 .wl-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 8px; }
 .wl-head h3 { font-family: var(--serif); font-weight: 500; font-size: 22px; letter-spacing: -0.01em; }
-.wl-year { font-family: var(--mono); font-size: 12.5px; color: var(--muted-soft); flex: none; }
+.wl-year { font-family: var(--mono); font-size: 12.5px; color: var(--muted); flex: none; }
 .work-list p { font-size: 15px; color: var(--body); max-width: 44em; }
 .review-intro { max-width: 44em; margin-bottom: 32px; color: var(--body); }
 .review-steps { margin-bottom: 32px; }
@@ -354,7 +356,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
 }
 .foot-links a { color: var(--on-dark-soft); font-size: 14px; }
 .foot-links a:hover { color: var(--on-dark); }
-.foot-fine { max-width: var(--max); margin: 0 auto; font-size: 13px; color: #6c6a64; }
+.foot-fine { max-width: var(--max); margin: 0 auto; font-size: 13px; color: var(--on-dark-soft); }
 
 /* ── Reveal on scroll ── */
 @media (prefers-reduced-motion: no-preference) {
@@ -819,7 +821,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
   font-family: var(--mono);
   font-size: 12px;
   font-weight: 500;
-  color: var(--coral);
+  color: var(--coral-ink);
   padding-top: 4px;
 }
 .feature > div,
@@ -890,7 +892,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
   height: 40px; padding: 0 18px;
   border-radius: 980px;
   font-size: 14px; font-weight: 500;
-  background: var(--coral); color: #fff;
+  background: var(--coral-fill); color: #fff;
   transition: background 0.18s ease;
 }
 .dl-btn:hover { background: var(--coral-active); }
@@ -899,7 +901,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
 .dl-alt a:hover { color: var(--coral); }
 .dl-more { margin-top: 12px; }
 .dl-more summary {
-  cursor: pointer; font-size: 13.5px; color: var(--coral);
+  cursor: pointer; font-size: 13.5px; color: var(--coral-ink);
   list-style: none; width: fit-content;
 }
 .dl-more summary::-webkit-details-marker { display: none; }
@@ -1084,3 +1086,13 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline
   .nav nav { order: 3; width: 100%; }
 }
 @media (max-width: 1023px) and (min-width: 901px) { .nav { gap: 16px; } .nav nav { gap: 16px; } }
+
+/* Links read as links: underlined inside running text and beside lists. */
+.work-list p:not(.wl-links) a, .more-oss a, .text-link, .prose-note a, .about-text a, .dl-note a {
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+}
+.foot-fine a, .page-close a:not(.btn) { color: #e39a7e; }
+.footer .motion-toggle { color: var(--on-dark-soft); border-color: #4a463f; }
+.footer .motion-toggle:hover { color: var(--on-dark); border-color: var(--on-dark-soft); }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline-color: var(--coral-fill); }
+.footer a:focus-visible, .page-close a:focus-visible, .cta-band a:focus-visible { outline-color: #e39a7e; }
